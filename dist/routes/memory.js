@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const auth_1 = require("../middleware/auth");
+const memory_1 = require("../controllers/memory");
+const router = (0, express_1.Router)();
+router.use(auth_1.auth);
+router.get("/", memory_1.getMemories);
+router.post("/", memory_1.addMemory);
+router.delete("/:id", memory_1.deleteMemory);
+exports.default = router;

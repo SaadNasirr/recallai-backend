@@ -1,0 +1,13 @@
+{
+  "watch": ["src"],
+  "ext": "ts,json",
+  "ignore": [
+    ".cursor/**",
+    "uploads/**",
+    "*.log",
+    "dist/**",
+    "node_modules/**"
+  ],
+  "exec": "ts-node src/index.ts"
+}
+
